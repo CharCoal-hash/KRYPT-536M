@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.key
+*.krypt
+/windows/build/*
+/macos/build/*
+/linux/build/*
